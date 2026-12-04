@@ -1,0 +1,7 @@
+// Barrel for the lib modules. Import individual files or this index.
+export * as physics from './platformer-physics.js';
+export * as hazards from './hazard-kit.js';
+export * as worldgen from './world-gen.js';
+export * as autopilot from './autopilot-kit.js';
+export * as collision2d from './collision2d.js';
+export * as physics2d from './physics2d.js';
